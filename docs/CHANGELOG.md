@@ -7,6 +7,8 @@ this package adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+- Widen `engines.dsh` and the `@deepseek-ai/dsh` peer range to admit DSH `0.3.0-rc.1` (`|| ^0.3.0-rc.1`); the host boot gate skipped the whole bundle on 0.3.0-rc.1 because the old ceiling stopped at `0.2.3-alpha.2`.
+- 放宽 `engines.dsh` 与 `@deepseek-ai/dsh` peer 范围以接纳 DSH `0.3.0-rc.1`（追加 `|| ^0.3.0-rc.1`）；旧上界止于 `0.2.3-alpha.2`，宿主启动门禁会在 0.3.0-rc.1 上跳过整个 bundle。
 - Respect scoped tool visibility and conditional registration on the DSH 0.3 registry (#1147).
 - 在 DSH 0.3 工具注册表上按作用域查询工具，并保留条件注册限制（#1147）。
 - Preserve the written file's own `LastWriteTime` on Windows: an atomic replace no longer restores the pre-edit timestamp, so equal-length edits advance mtime and Git or Python no longer reuses stale bytes (#1070, #1072).
